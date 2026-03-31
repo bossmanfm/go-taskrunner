@@ -1,0 +1,5 @@
+go-taskrunner
+*.exe
+*.log
+tasks.txt
+.DS_Store
